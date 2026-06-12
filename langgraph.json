@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./m2l1.py:agent"
+  },
+  "env" : "../.env"
+}
